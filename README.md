@@ -1,5 +1,5 @@
 ## Mabuhay👋
-I am Christel Sanoy Entry-Level frontend web developer and transitioning to entry level fullstack web developer. My current techstaks are HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, React.js, and Next.js and I previously use PHP and MySQL for our capstone project. I am passionate about building responsive and user-friendly web applications while maintaining code readability, maintainability, and scalability.
+I am Christel Sanoy, an Entry-Level frontend web developer and transitioning to entry-level full-stack web developer. My current tech stacks are HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, React.js, and Next.js, I previously used PHP and MySQL for our capstone project. I am passionate about building responsive and user-friendly web applications while maintaining code readability, maintainability, and scalability.
 <!--
 **Tel2001/Tel2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
